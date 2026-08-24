@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "ZAAMBIX",
+    "slug": "zaambix",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "zaambix",
+    "assetBundlePatterns": ["**/*"],
+    "android": { "package": "com.zaambix.social" },
+    "ios": { "bundleIdentifier": "com.zaambix.social" },
+    "plugins": ["expo-image-picker"]
+  }
+}
